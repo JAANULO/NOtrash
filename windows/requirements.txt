@@ -1,0 +1,2 @@
+# Puste wpisy dla pliku tekstowego zależnosci.
+# Używa wbudowanych modułów (PowerShell, subprocess).

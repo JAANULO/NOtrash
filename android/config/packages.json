@@ -1,0 +1,19 @@
+{
+  "packages": [
+    {
+      "id": "com.facebook.system",
+      "name": "Zarządzanie Facebookiem (Systemowo)",
+      "safe_to_remove": true
+    },
+    {
+      "id": "com.facebook.appmanager",
+      "name": "Facebook App Manager",
+      "safe_to_remove": true
+    },
+    {
+      "id": "com.miui.analytics",
+      "name": "Telemetria Xiaomi (MIUI Analytics)",
+      "safe_to_remove": true
+    }
+  ]
+}

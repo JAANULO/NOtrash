@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "disable_cortana",
+      "name": "Wyłącz Cortanę",
+      "module": "apps",
+      "action": "remove",
+      "target": "Microsoft.549981C3F5F10"
+    },
+    {
+      "id": "disable_telemetry",
+      "name": "Zablokuj Telemetrię",
+      "module": "privacy",
+      "action": "disable",
+      "target": "AllowTelemetry"
+    },
+    {
+      "id": "disable_diagtrack",
+      "name": "Zatrzymaj Usługę DiagTrack",
+      "module": "services",
+      "action": "stop",
+      "target": "DiagTrack"
+    }
+  ]
+}
