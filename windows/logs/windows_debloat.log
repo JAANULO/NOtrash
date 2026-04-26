@@ -1,1 +1,255 @@
 [2026-04-17 09:20:11] [DRY-RUN] Usunięto aplikację (UWP/WinGet): Microsoft.Wallet
+[2026-04-26 15:02:16] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-02-15.reg
+[2026-04-26 15:02:16] Nie wspierany mod/action: apps/remove
+[2026-04-26 15:16:54] [DRY-RUN] Zmodyfikowano rejestr: AllowTelemetry = 0
+[2026-04-26 15:36:41] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-36-41.reg
+[2026-04-26 15:36:41] Błąd wyłączenia opcji: Set-ItemProperty : ˝Ądany dost©p do rejestru jest niedozwolony.
+At line:1 char:175
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...\DataCollection:String) [Set-ItemProperty], SecurityException
+    + FullyQualifiedErrorId : System.Security.SecurityException,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:36:41] Błąd wyłączenia opcji: New-Item : Odmowa dost©pu do klucza rejestru 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy'.
+At line:1 char:76
++ ... rivacy')) { New-Item -Path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...dows\AppPrivacy:String) [New-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Set-ItemProperty : Cannot find path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy' because it does not exist.
+At line:1 char:167
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (HKLM:\SOFTWARE\...dows\AppPrivacy:String) [Set-ItemProperty], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:36:41] Blokada systemowa: BingSearchEnabled ustawiono pomyślnie.
+[2026-04-26 15:36:41] Błąd wyłączenia opcji: New-Item : Odmowa dost©pu do klucza rejestru 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Windows Search'.
+At line:1 char:80
++ ... Search')) { New-Item -Path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...\Windows Search:String) [New-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Set-ItemProperty : Cannot find path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\Windows Search' because it does not exist.
+At line:1 char:175
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (HKLM:\SOFTWARE\...\Windows Search:String) [Set-ItemProperty], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:36:42] Błąd wyłączania usługi DiagTrack: None
+[2026-04-26 15:36:42] Błąd wyłączania usługi dmwappushservice: None
+[2026-04-26 15:38:10] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-38-10.reg
+[2026-04-26 15:38:10] Błąd wyłączenia opcji: Set-ItemProperty : ˝Ądany dost©p do rejestru jest niedozwolony.
+At line:1 char:175
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...\DataCollection:String) [Set-ItemProperty], SecurityException
+    + FullyQualifiedErrorId : System.Security.SecurityException,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:38:10] Błąd wyłączenia opcji: New-Item : Odmowa dost©pu do klucza rejestru 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy'.
+At line:1 char:76
++ ... rivacy')) { New-Item -Path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...dows\AppPrivacy:String) [New-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Set-ItemProperty : Cannot find path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy' because it does not exist.
+At line:1 char:167
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (HKLM:\SOFTWARE\...dows\AppPrivacy:String) [Set-ItemProperty], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:38:11] Blokada systemowa: BingSearchEnabled ustawiono pomyślnie.
+[2026-04-26 15:38:11] Błąd wyłączenia opcji: New-Item : Odmowa dost©pu do klucza rejestru 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Windows Search'.
+At line:1 char:80
++ ... Search')) { New-Item -Path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...\Windows Search:String) [New-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Set-ItemProperty : Cannot find path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\Windows Search' because it does not exist.
+At line:1 char:175
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (HKLM:\SOFTWARE\...\Windows Search:String) [Set-ItemProperty], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:38:11] Błąd wyłączania usługi DiagTrack: Stop-Service : Service '—rodowiska i telemetria poĄczonego uľytkownika (DiagTrack)' cannot be stopped due to the following error: Nie moľna ut
+worzy† usugi DiagTrack na komputerze '.'.
+At line:1 char:1
++ Stop-Service -Name DiagTrack -Force; Set-Service -Name DiagTrack -Sta ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) [Stop-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.StopServiceCommand
+ 
+Set-Service : Service '—rodowiska i telemetria poĄczonego uľytkownika (DiagTrack)' cannot be configured due to the following error: Odmowa dos
+t©pu
+At line:1 char:38
++ ... e DiagTrack -Force; Set-Service -Name DiagTrack -StartupType Disabled
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (System.ServiceProcess.ServiceController:ServiceController) [Set-Service], ServiceCommandExcep 
+   tion
+    + FullyQualifiedErrorId : CouldNotSetService,Microsoft.PowerShell.Commands.SetServiceCommand
+ 
+
+[2026-04-26 15:38:11] Błąd wyłączania usługi dmwappushservice: Stop-Service : Service 'Usuga routingu komunikat˘w wypychanych protokou aplikacji bezprzewodowych (WAP) aplikacji ZarzĄdzanie urzĄdzeniami (d
+mwappushservice)' cannot be stopped due to the following error: Nie moľna utworzy† usugi dmwappushservice na komputerze '.'.
+At line:1 char:1
++ Stop-Service -Name dmwappushservice -Force; Set-Service -Name dmwappu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) [Stop-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.StopServiceCommand
+ 
+Set-Service : Service 'Usuga routingu komunikat˘w wypychanych protokou aplikacji bezprzewodowych (WAP) aplikacji ZarzĄdzanie urzĄdzeniami (dm
+wappushservice)' cannot be configured due to the following error: Odmowa dost©pu
+At line:1 char:45
++ ... vice -Force; Set-Service -Name dmwappushservice -StartupType Disabled
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (System.ServiceProcess.ServiceController:ServiceController) [Set-Service], ServiceCommandExcep 
+   tion
+    + FullyQualifiedErrorId : CouldNotSetService,Microsoft.PowerShell.Commands.SetServiceCommand
+ 
+
+[2026-04-26 15:41:18] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-41-18.reg
+[2026-04-26 15:41:18] Błąd wyłączenia opcji: Set-ItemProperty : ˝Ądany dost©p do rejestru jest niedozwolony.
+At line:1 char:175
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...\DataCollection:String) [Set-ItemProperty], SecurityException
+    + FullyQualifiedErrorId : System.Security.SecurityException,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:41:27] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-41-27.reg
+[2026-04-26 15:41:27] Błąd wyłączenia opcji: Set-ItemProperty : ˝Ądany dost©p do rejestru jest niedozwolony.
+At line:1 char:175
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...\DataCollection:String) [Set-ItemProperty], SecurityException
+    + FullyQualifiedErrorId : System.Security.SecurityException,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:41:27] Błąd wyłączenia opcji: New-Item : Odmowa dost©pu do klucza rejestru 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy'.
+At line:1 char:76
++ ... rivacy')) { New-Item -Path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...dows\AppPrivacy:String) [New-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Set-ItemProperty : Cannot find path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy' because it does not exist.
+At line:1 char:167
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (HKLM:\SOFTWARE\...dows\AppPrivacy:String) [Set-ItemProperty], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:41:27] Błąd wyłączenia opcji: New-Item : Odmowa dost©pu do klucza rejestru 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Windows Search'.
+At line:1 char:80
++ ... Search')) { New-Item -Path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (HKEY_LOCAL_MACH...\Windows Search:String) [New-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Set-ItemProperty : Cannot find path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\Windows Search' because it does not exist.
+At line:1 char:175
++ ... Out-Null }; Set-ItemProperty -Path 'HKLM:\SOFTWARE\Policies\Microsoft ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (HKLM:\SOFTWARE\...\Windows Search:String) [Set-ItemProperty], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetItemPropertyCommand
+ 
+
+[2026-04-26 15:41:28] Błąd wyłączania usługi DiagTrack: Stop-Service : Service '—rodowiska i telemetria poĄczonego uľytkownika (DiagTrack)' cannot be stopped due to the following error: Nie moľna ut
+worzy† usugi DiagTrack na komputerze '.'.
+At line:1 char:1
++ Stop-Service -Name DiagTrack -Force; Set-Service -Name DiagTrack -Sta ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) [Stop-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.StopServiceCommand
+ 
+Set-Service : Service '—rodowiska i telemetria poĄczonego uľytkownika (DiagTrack)' cannot be configured due to the following error: Odmowa dos
+t©pu
+At line:1 char:38
++ ... e DiagTrack -Force; Set-Service -Name DiagTrack -StartupType Disabled
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (System.ServiceProcess.ServiceController:ServiceController) [Set-Service], ServiceCommandExcep 
+   tion
+    + FullyQualifiedErrorId : CouldNotSetService,Microsoft.PowerShell.Commands.SetServiceCommand
+ 
+
+[2026-04-26 15:41:28] Błąd wyłączania usługi dmwappushservice: Stop-Service : Service 'Usuga routingu komunikat˘w wypychanych protokou aplikacji bezprzewodowych (WAP) aplikacji ZarzĄdzanie urzĄdzeniami (d
+mwappushservice)' cannot be stopped due to the following error: Nie moľna utworzy† usugi dmwappushservice na komputerze '.'.
+At line:1 char:1
++ Stop-Service -Name dmwappushservice -Force; Set-Service -Name dmwappu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) [Stop-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.StopServiceCommand
+ 
+Set-Service : Service 'Usuga routingu komunikat˘w wypychanych protokou aplikacji bezprzewodowych (WAP) aplikacji ZarzĄdzanie urzĄdzeniami (dm
+wappushservice)' cannot be configured due to the following error: Odmowa dost©pu
+At line:1 char:45
++ ... vice -Force; Set-Service -Name dmwappushservice -StartupType Disabled
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (System.ServiceProcess.ServiceController:ServiceController) [Set-Service], ServiceCommandExcep 
+   tion
+    + FullyQualifiedErrorId : CouldNotSetService,Microsoft.PowerShell.Commands.SetServiceCommand
+ 
+
+[2026-04-26 15:43:26] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-43-26.reg
+[2026-04-26 15:43:27] Błąd wyłączania usługi DiagTrack: Stop-Service : Service '—rodowiska i telemetria poĄczonego uľytkownika (DiagTrack)' cannot be stopped due to the following error: Nie moľna ut
+worzy† usugi DiagTrack na komputerze '.'.
+At line:1 char:1
++ Stop-Service -Name DiagTrack -Force; Set-Service -Name DiagTrack -Sta ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) [Stop-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.StopServiceCommand
+ 
+Set-Service : Service '—rodowiska i telemetria poĄczonego uľytkownika (DiagTrack)' cannot be configured due to the following error: Odmowa dos
+t©pu
+At line:1 char:38
++ ... e DiagTrack -Force; Set-Service -Name DiagTrack -StartupType Disabled
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (System.ServiceProcess.ServiceController:ServiceController) [Set-Service], ServiceCommandExcep 
+   tion
+    + FullyQualifiedErrorId : CouldNotSetService,Microsoft.PowerShell.Commands.SetServiceCommand
+ 
+
+[2026-04-26 15:43:27] Błąd wyłączania usługi dmwappushservice: Stop-Service : Service 'Usuga routingu komunikat˘w wypychanych protokou aplikacji bezprzewodowych (WAP) aplikacji ZarzĄdzanie urzĄdzeniami (d
+mwappushservice)' cannot be stopped due to the following error: Nie moľna utworzy† usugi dmwappushservice na komputerze '.'.
+At line:1 char:1
++ Stop-Service -Name dmwappushservice -Force; Set-Service -Name dmwappu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) [Stop-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.StopServiceCommand
+ 
+Set-Service : Service 'Usuga routingu komunikat˘w wypychanych protokou aplikacji bezprzewodowych (WAP) aplikacji ZarzĄdzanie urzĄdzeniami (dm
+wappushservice)' cannot be configured due to the following error: Odmowa dost©pu
+At line:1 char:45
++ ... vice -Force; Set-Service -Name dmwappushservice -StartupType Disabled
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (System.ServiceProcess.ServiceController:ServiceController) [Set-Service], ServiceCommandExcep 
+   tion
+    + FullyQualifiedErrorId : CouldNotSetService,Microsoft.PowerShell.Commands.SetServiceCommand
+ 
+
+[2026-04-26 15:48:40] [DRY-RUN] Zatrzymano i wyłączono usługę: DiagTrack
+[2026-04-26 15:48:40] [DRY-RUN] Zatrzymano i wyłączono usługę: dmwappushservice
+[2026-04-26 15:48:43] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-48-43.reg
+[2026-04-26 15:48:43] Wyłączono usługę: DiagTrack
+[2026-04-26 15:48:43] Wyłączono usługę: dmwappushservice
+[2026-04-26 15:48:59] Stworzono backup reg: c:\Users\atona\Documents\GitHub\NOtrash\windows\backup\registry_2026-04-26_15-48-59.reg
+[2026-04-26 15:49:00] Blokada systemowa: AllowTelemetry ustawiono pomyślnie.
+[2026-04-26 15:49:00] Blokada systemowa: LetAppsRunInBackground ustawiono pomyślnie.
+[2026-04-26 15:49:00] Blokada systemowa: BingSearchEnabled ustawiono pomyślnie.
+[2026-04-26 15:49:00] Blokada systemowa: AllowCortana ustawiono pomyślnie.
+[2026-04-26 15:49:00] Wyłączono usługę: DiagTrack
+[2026-04-26 15:49:00] Wyłączono usługę: dmwappushservice

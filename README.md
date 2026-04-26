@@ -75,7 +75,7 @@ pip install -r requirements.txt
 Pobierz Android SDK Platform Tools (samo ADB, bez całego Android Studio):
 https://developer.android.com/tools/releases/platform-tools
 
-Dodaj folder z `adb.exe` do zmiennej PATH lub umieść go w `android/tools/`.
+Dodaj folder z `adb.exe` do zmiennej PATH lub umieść go bezpośrednio w folderze `android/`. Skrypt automatycznie podniesie ścieżkę środowiskową w locie.
 
 ## Uruchomienie - Android
 
@@ -159,14 +159,15 @@ Windows 10/11 domyślnie instaluje wiele aplikacji i usług, których większoś
 - backup rejestru przed każdą zmianą (możliwość cofnięcia)
 - tryb podglądu (*dry run*) — zobaczysz co zostanie zrobione, zanim to zrobisz
 - GUI z listą checkboxów — sam wybierasz co chcesz usunąć
+- wbudowana w interfejs konsola logów wypluwająca na żywo zdarzenia procesów
+- tryb *Hard Remove* odpinający pakiety z wbudowanego obrazu Windowsa (ProvisionedPackage)
 
 ## Wymagania - Windows
 
 - Windows 10 (v1903+) lub Windows 11
 - Python 3.10+
 - PowerShell 5.1+ (wbudowany w Windows)
-- `winget` — menedżer pakietów Microsoftu (wbudowany od Win11 / Win10 po aktualizacji)
-- uruchomienie jako Administrator
+- skrypt posiada zintegrowany moduł UAC (samoczynnie prosi o podniesienie uprawnień Administratora przy starcie)
 
 ## Instalacja - Windows
 
@@ -176,7 +177,7 @@ cd NOtrash/windows
 pip install -r requirements.txt
 ```
 
-Uruchom jako Administrator:
+Uruchom aplikację:
 
 ```bash
 python main.py
@@ -197,7 +198,7 @@ python main.py
 | GUI | Python + tkinter | interfejs użytkownika |
 | Logika | Python | orchestracja zadań |
 | Wykonanie | PowerShell | operacje systemowe |
-| Pakiety | winget | usuwanie aplikacji |
+| Pakiety | PowerShell (Appx) | dynamiczne skanowanie i usuwanie |
 | Konfiguracja | JSON | lista zadań |
 
 ## Bezpieczeństwo - Windows
@@ -215,7 +216,7 @@ Backup rejestru zapisywany jest do `backup/` jako plik `.reg`. Aby cofnąć zmia
 Dwuklik na plik .reg → "Tak" w oknie potwierdzenia
 ```
 
-Usunięte aplikacje można ponownie zainstalować przez Microsoft Store lub `winget install`.
+Usunięte aplikacje można ponownie zainstalować przez Microsoft Store (UWAGA: Zastosowanie flagi TRWAŁEGO usunięcia pakietu z obrazu dysku dla wszystkich użytkowników całkowicie blokuje możliwość pobrania starych komponentów).
 
 ## Licencja
 

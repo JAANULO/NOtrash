@@ -1,25 +1,73 @@
 {
   "tasks": [
     {
-      "id": "disable_cortana",
-      "name": "Wyłącz Cortanę",
-      "module": "apps",
-      "action": "remove",
-      "target": "Microsoft.549981C3F5F10"
-    },
-    {
       "id": "disable_telemetry",
-      "name": "Zablokuj Telemetrię",
+      "name": "Zablokuj Telemetrię Systemową (Windows DataCollection)",
       "module": "privacy",
       "action": "disable",
-      "target": "AllowTelemetry"
+      "target": {
+          "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+          "key": "AllowTelemetry",
+          "value": 0,
+          "type": "DWord"
+      }
+    },
+    {
+      "id": "disable_background_apps",
+      "name": "Zablokuj uruchamianie aplikacji UWP w tle (LetAppsRunInBackground)",
+      "module": "privacy",
+      "action": "disable",
+      "target": {
+          "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+          "key": "LetAppsRunInBackground",
+          "value": 2,
+          "type": "DWord"
+      }
+    },
+    {
+      "id": "disable_bing_search",
+      "name": "Wyłącz wyniki sieci Web (Bing) w Wyszukiwarce Menu Start",
+      "module": "privacy",
+      "action": "disable",
+      "target": {
+          "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+          "key": "BingSearchEnabled",
+          "value": 0,
+          "type": "DWord"
+      }
+    },
+    {
+      "id": "disable_cortana",
+      "name": "Zablokuj Asystentkę Cortana na pasku (Rejestr)",
+      "module": "privacy",
+      "action": "disable",
+      "target": {
+          "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+          "key": "AllowCortana",
+          "value": 0,
+          "type": "DWord"
+      }
+    },
+    {
+      "id": "stop_sysmain",
+      "name": "Wyłącz Auto-Start buforu plików z dysków SysMain (Superfetch)",
+      "module": "services",
+      "action": "stop",
+      "target": "SysMain"
     },
     {
       "id": "disable_diagtrack",
-      "name": "Zatrzymaj Usługę DiagTrack",
+      "name": "Zatrzymaj i wyłącz usługę Connected User Experiences (DiagTrack)",
       "module": "services",
       "action": "stop",
       "target": "DiagTrack"
+    },
+    {
+      "id": "disable_wappush",
+      "name": "Zatrzymaj i wyłącz usługę powiązaną z przesyłem logów (dmwappushservice)",
+      "module": "services",
+      "action": "stop",
+      "target": "dmwappushservice"
     }
   ]
 }

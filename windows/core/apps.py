@@ -17,7 +17,7 @@ def remove_app(app_id, dry_run=False, hard_remove=False):
     try:
         # Zwiększamy timeout ze względu na podwójne obciążenie dla flagi hard_remove
         timeout_val = 120 if hard_remove else 60
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout_val)
+        result = subprocess.run(cmd, capture_output=True, text=True, errors="ignore", timeout=timeout_val)
         if result.returncode == 0:
             return True, f"Usunięto pomyślnie z zasobów appx: {app_id}"
         else:

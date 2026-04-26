@@ -15,7 +15,7 @@ def create_registry_backup():
     # Przykładowy backup HKLM\SOFTWARE\Policies\Microsoft\Windows\DataCollection
     # To jest demonstracyjny backup dla telemetrii, w pełnej wersji byłoby więcej kluczy
     cmd = ["reg", "export", r"HKLM\SOFTWARE\Policies\Microsoft\Windows\DataCollection", filepath, "/y"]
-    result = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    result = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, errors="ignore")
     
     if result.returncode == 0:
         return True, filepath

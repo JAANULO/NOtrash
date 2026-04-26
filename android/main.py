@@ -4,6 +4,7 @@ import os
 import sys
 import threading
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+os.environ["PATH"] += os.pathsep + os.path.dirname(os.path.abspath(__file__))
 
 from core.adb_client import get_connected_devices, get_oem_packages
 from core.packages import remove_bloatware
